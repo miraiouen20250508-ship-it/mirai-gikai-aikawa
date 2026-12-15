@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="宮ヶ瀬ダムと中津川、丹沢の山並みのマーク">
+  <path d="M4 24 L16 10 L26 20 L34 12 L44 24 Z" fill="#1a5c3f"/>
+  <path d="M10 26 L38 26 L34 38 L14 38 Z" fill="#2e7d9b"/>
+  <path d="M4 42 Q14 36 24 42 Q34 48 44 42 L44 46 Q34 52 24 46 Q14 40 4 46 Z" fill="#854d0e"/>
+  <circle cx="38" cy="9" r="4" fill="#d97706"/>
+</svg>

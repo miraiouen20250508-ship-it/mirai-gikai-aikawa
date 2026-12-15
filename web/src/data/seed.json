@@ -1,0 +1,1738 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "愛川町議会の令和8年は、1月の臨時会と、3月・5月・9月・12月の定例会4回の計5会期です。5月定例会は町長選挙のため通常の6月から前倒しされ、6月14日の町長選挙で茅大夢氏が当選して6月29日に町長に就任しました。令和9年第1回定例会は開催予定としてのみ触れています。\n1月臨時会では物価高騰対策の補正予算と水道事業給水条例改正を全会一致で可決。3月定例会では一般会計当初予算158億900万円（前年度比+2.7%、6年連続過去最大）が賛成12・反対1で可決され、観光・産業連携拠点づくり事業に関する附帯決議も可決されました。子ども・子育て支援金関係の国民健康保険税条例改正などは賛成10・反対3と意見が分かれました。9月定例会では令和7年度決算6件を認定し、意見書4件を国へ提出しています。\n個別に確認できた議案等は計112件です。一般質問は定例会4回で延べ43人です。議員別・会派別の賛否は公式に公表されており、確認できた範囲で賛否数を掲載しています。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年第1回臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "bills": [
+        {
+          "id": "2026-01-extra1-item1",
+          "number": "未確認",
+          "title": "愛川町水道事業給水条例の一部改正（正式件名未確認）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "災害時等に他市町村の指定工事事業者も給水装置工事を実施できるようにする改正。能登半島地震を踏まえたもの（議会だより188号）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori188web1.pdf"
+        },
+        {
+          "id": "2026-01-extra1-item2",
+          "number": "未確認",
+          "title": "令和7年度愛川町一般会計補正予算（第6号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "国の物価高騰対応重点支援地方創生臨時交付金を活用。小中学校給食費1〜3月分全額補助3,289万5千円、保育園・幼稚園園児1人計13,500円の給食費相当補助、ひとり親世帯（児童扶養手当受給）1世帯2万円、省エネ家電買替最大5万円補助（事業費1,000万円）、畜産飼料・認定農業者肥料補助、福祉施設・病院・集会所の光熱費支援等。",
+          "sourceUrl": "https://topics.smt.docomo.ne.jp/amp/article/townnews/region/townnews-821875"
+        }
+      ],
+      "questions": [],
+      "startDate": "2026-01-15",
+      "endDate": "2026-01-15",
+      "overview": "会期1日間。物価高騰対策に係る補正予算など2議案をいずれも全会一致で可決した。",
+      "notes": "議案番号は公式資料で確認できなかったため「未確認」としている（3月定例会は町長提出第3号から始まる）。",
+      "sourceUrls": [
+        "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori188web1.pdf",
+        "https://topics.smt.docomo.ne.jp/amp/article/townnews/region/townnews-821875",
+        "https://www.town.aikawa.kanagawa.jp/assembly/kouhou/gikai_dayori/17737.html"
+      ]
+    },
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第1回定例会（3月）",
+      "type": "定例会",
+      "status": "held",
+      "bills": [
+        {
+          "id": "2026-03-regular1-3",
+          "number": "町長提出第3号",
+          "title": "愛川町非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "町長提出第4号",
+          "title": "愛川町国民健康保険税条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3",
+          "summary": "子ども・子育て支援金制度創設に伴い国民健康保険税に納付金分を追加し、税率等を見直すもの。低所得者への軽減措置等を含む（議会だより189号）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "町長提出第5号",
+          "title": "愛川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "乳児等通園支援（こども誰でも通園制度）関係の基準改正。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "町長提出第6号",
+          "title": "愛川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "町長提出第7号",
+          "title": "愛川町介護保険条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "税制改正に伴う第1号被保険者の保険料段階の見直し等。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "町長提出第8号",
+          "title": "愛川町都市公園の設置及び管理に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "中津工業団地第1号公園プールの廃止関係（議会だより189号）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "町長提出第9号",
+          "title": "愛川町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "町長提出第10号",
+          "title": "愛川町火災予防条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "簡易サウナ設備等に関する基準の整備。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "町長提出第11号",
+          "title": "専決処分の承認について（令和7年度愛川町一般会計補正予算（第7号））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "衆議院議員総選挙の執行経費（2026年1月27日公示、2月8日執行）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "町長提出第12号",
+          "title": "令和7年度愛川町一般会計補正予算（第8号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "町長提出第13号",
+          "title": "令和7年度愛川町国民健康保険特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "町長提出第14号",
+          "title": "令和7年度愛川町後期高齢者医療特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "町長提出第15号",
+          "title": "令和7年度愛川町介護保険特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "町長提出第16号",
+          "title": "令和7年度愛川町公共下水道事業会計補正予算（第4号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "町長提出第17号",
+          "title": "令和7年度愛川町水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "町長提出第18号",
+          "title": "令和8年度愛川町一般会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成12・反対1",
+          "summary": "158億900万円、前年度比+2.7%（+4億900万円）で6年連続過去最大。全会計総額282億9,422万6千円（+2.8%）。「切れ目のない子育て支援と町民生活重視の予算」。小学校給食費の完全無償化、中学校給食費の保護者負担軽減、高齢者フリーパス（かなちゃんパス）購入費助成、乳児等通園支援、保育士等給付金の拡大、18歳までの小児医療費助成、校務支援システム導入、消防無線整備・半原分署改修等。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "町長提出第19号",
+          "title": "令和8年度愛川町国民健康保険特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3",
+          "summary": "45億7,100万円（前年度比+1.5%）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "町長提出第20号",
+          "title": "令和8年度愛川町後期高齢者医療特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3",
+          "summary": "8億5,200万9千円（前年度比+17.0%、議会だより189号表記）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "町長提出第21号",
+          "title": "令和8年度愛川町介護保険特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "38億円（前年度比+2.3%）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "町長提出第22号",
+          "title": "令和8年度愛川町公共下水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3",
+          "summary": "21億22万6千円（前年度比+1.3%）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "町長提出第23号",
+          "title": "令和8年度愛川町水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "11億6,200万円（前年度比+4.3%）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "町長提出第24号",
+          "title": "指定管理者の指定について（川北児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "町長提出第25号",
+          "title": "指定管理者の指定について（宮本児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "町長提出第26号",
+          "title": "指定管理者の指定について（原臼児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "町長提出第27号",
+          "title": "指定管理者の指定について（両向児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-28",
+          "number": "町長提出第28号",
+          "title": "指定管理者の指定について（細野児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-29",
+          "number": "町長提出第29号",
+          "title": "指定管理者の指定について（田代児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-30",
+          "number": "町長提出第30号",
+          "title": "指定管理者の指定について（角田児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-31",
+          "number": "町長提出第31号",
+          "title": "指定管理者の指定について（三増児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-32",
+          "number": "町長提出第32号",
+          "title": "指定管理者の指定について（小沢児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-33",
+          "number": "町長提出第33号",
+          "title": "指定管理者の指定について（上熊坂児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-34",
+          "number": "町長提出第34号",
+          "title": "指定管理者の指定について（熊坂児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-35",
+          "number": "町長提出第35号",
+          "title": "指定管理者の指定について（下谷八菅山児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-36",
+          "number": "町長提出第36号",
+          "title": "指定管理者の指定について（二井坂児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-37",
+          "number": "町長提出第37号",
+          "title": "指定管理者の指定について（桜台児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-38",
+          "number": "町長提出第38号",
+          "title": "指定管理者の指定について（坂本児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-39",
+          "number": "町長提出第39号",
+          "title": "指定管理者の指定について（六倉児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-40",
+          "number": "町長提出第40号",
+          "title": "指定管理者の指定について（大塚児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-41",
+          "number": "町長提出第41号",
+          "title": "指定管理者の指定について（春日台児童館）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-42",
+          "number": "町長提出第42号",
+          "title": "町道路線の認定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-43",
+          "number": "町長提出第43号",
+          "title": "令和7年度愛川町一般会計補正予算（第9号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "会期途中追加。物価高対応子育て応援手当の繰越明許等（議会だより189号）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-item42",
+          "number": "議員提出第1号",
+          "title": "町長提出議案第18号「令和8年度愛川町一般会計予算」に対する附帯決議について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "観光・産業連携拠点づくり事業の基本設計業務委託について、議会と十分な協議・内容説明を行い、適切な時期に議会へ提出することを求める趣旨（議会だより189号）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
+        },
+        {
+          "id": "2026-03-regular1-item43",
+          "number": "人事関係（番号未確認）",
+          "title": "人権擁護委員候補者の推薦に係る意見について（染矢智美氏）",
+          "result": "意見（諮問）",
+          "detailStatus": "pending",
+          "vote": "未確認",
+          "summary": "任期満了に伴う推薦。審議結果PDFには掲載なし（議会だより189号・提出予定議案一覧表）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
+        },
+        {
+          "id": "2026-03-regular1-item44",
+          "number": "人事関係（番号未確認）",
+          "title": "人権擁護委員候補者の推薦に係る意見について（大矢直和氏）",
+          "result": "意見（諮問）",
+          "detailStatus": "pending",
+          "vote": "未確認",
+          "summary": "任期満了に伴う推薦。審議結果PDFには掲載なし（議会だより189号・提出予定議案一覧表）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
+        },
+        {
+          "id": "2026-03-regular1-item45",
+          "number": "陳情第1号",
+          "title": "臓器移植に関わる不正な臓器取引や移植目的の渡航等を防止し、国民が知らずに犯罪に巻き込まれることを防ぐための環境整備等を求める意見書提出の陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和7年11月21日受理。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
+        },
+        {
+          "id": "2026-03-regular1-item46",
+          "number": "陳情第2号",
+          "title": "「最低賃金の改善と中小企業支援の拡充を求める意見書」の採択を求める陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和7年11月28日受理。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "井上博明",
+          "kind": "一般質問",
+          "topic": "町長の政治姿勢について／宮原用水路歩道整備について／学校給食の無償化について",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "今後の愛川町が目指すべき将来像、将来像実現のために特に重要と考える施策分野、町民に伝えたい政治姿勢・町政への思いを問うた。\n県道54号の宮原用水路沿いは転落防止フェンスの老朽化や路肩の崩れなど安全面の課題があるとして、今後の取り組みを問うた。\n令和8年度における小学校給食費無償化への対応状況と、今後の中学校給食費に対する町の考えを問うた。",
+          "answerSummary": "教育委員会会議録に報告された答弁要旨では、国から児童1人当たり月額5,200円が交付されるが不足分は保護者負担とせず町が負担し、令和8年度から小学校給食費を完全無償化するとした。中学校は給食費を月額6,200円に引き上げる一方、保護者負担を4,200円とし、実費月額6,800円との差額2,600円を町が負担する。無償化は国の方針が公表されていないため動向を注視するとした。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "茅孝之",
+          "kind": "一般質問",
+          "topic": "町職員の職場環境の整備について",
+          "faction": "令和あいかわ",
+          "questionSummary": "カスタマーハラスメントへの取り組みと、選択的週休3日制の導入について問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "花上功",
+          "kind": "一般質問",
+          "topic": "郷土愛を育む教育について",
+          "faction": "愛川の新時代",
+          "questionSummary": "郷土愛を育む教育の取り組みと成果を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "茅大夢",
+          "kind": "一般質問",
+          "topic": "路線バスについて",
+          "faction": "愛川の新時代",
+          "questionSummary": "本町とJR原当麻駅・北里大学病院方面を結ぶバス路線新設を要請する考えと、三ケ木・半原間を運行するバス路線への補助事業である広域的幹線的路線バス運行対策事業を廃止する考えを問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "井出一己",
+          "kind": "一般質問",
+          "topic": "福祉インフラの維持向上について／第一号公園交差点の安全について",
+          "faction": "公明党",
+          "questionSummary": "第10期介護保険事業計画の方向性、介護人材不足の現状と取り組み、有償ボランティアマッチングサービス「スケッター」への認識を問うた。\n令和7年度交通事故多発区間（地点）として神奈川県から指定された内容を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "渡辺基",
+          "kind": "一般質問",
+          "topic": "投票率の向上策について／適応指導教室について",
+          "faction": "愛川の新時代",
+          "questionSummary": "現在12か所の投票所を半数程度に集約する考え、共通投票所制度を導入する考え、選挙時におけるタクシー券配付による移動支援を問うた。\n町個別施設計画で令和12年度までに他の施設への機能移転を検討する方向が示されていることについて、現在の取り組み状況を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "岸上敦子",
+          "kind": "一般質問",
+          "topic": "子ども・子育て支援について／外出しやすい環境整備について",
+          "faction": "公明党",
+          "questionSummary": "本町における今後の子ども・子育て支援の考え方を問うた。\nパーキング・パーミット制度の周知と、公共施設における駐車場の整備を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "鈴木信一",
+          "kind": "一般質問",
+          "topic": "児童遊園地のあり方について",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "児童遊園地が本来果たすべき役割や必要性を整理する時期に来ているとして、あり方に対する町の考えを問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "阿部隆之",
+          "kind": "一般質問",
+          "topic": "愛川町都市公園の設置及び管理に関する条例及び施行規則の見直しによる民間等の利活用促進について",
+          "faction": "令和あいかわ",
+          "questionSummary": "民間等による都市公園の利活用を促進するため、都市公園条例を見直す考えを問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "熊坂健太郎",
+          "kind": "一般質問",
+          "topic": "デジタル化の推進について",
+          "faction": "愛川の新時代",
+          "questionSummary": "直近で実施した具体的なデジタル化の取り組み内容とその成果を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "佐藤りえ",
+          "kind": "一般質問",
+          "topic": "防災減災対策のさらなる向上に向けて／スマートフォン依存症対策について",
+          "faction": "公明党",
+          "questionSummary": "ペットの同行避難に備えた避難所のペットスペース確保状況、ペットと一緒の同行避難訓練の実施、携帯防災ボトルの推進を問うた。\n学校における現状認識と、情報モラル教育や生活習慣指導の観点から町の考えを問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        },
+        {
+          "member": "小島総一郎",
+          "kind": "一般質問",
+          "topic": "森林整備費について／県道54号について／観光・産業連携拠点づくり事業について",
+          "questionSummary": "森林環境譲与税の活用状況を問うた。\n馬渡橋右岸から旧役場出張所跡地間の道路整備と、高田橋右岸小沢地区の渋滞解消に向けた取り組みを問うた。\n原点に立ち戻り、計画を根本から再吟味する考えはないか問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+        }
+      ],
+      "startDate": "2026-02-27",
+      "endDate": "2026-03-25",
+      "overview": "会期27日間。令和8年度当初予算を中心に町長提出第3〜43号（41件）と議員提出第1号を審議し、全て原案可決。一般質問12人、会派代表質問、個人総括質疑が行われた。人権擁護委員候補者の推薦に係る意見2件、陳情2件は机上配付。議員辞職の許可などもあった（議会だより189号）。",
+      "notes": "審議結果は公式「令和8年第1回（3月）定例会 議案審議結果」PDFによる。起立多数の件は賛成・反対人数を併記。",
+      "sourceUrls": [
+        "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/nittei/reiwa6_3/17606.html",
+        "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf",
+        "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-01.pdf",
+        "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
+      ]
+    },
+    {
+      "id": "2026-05-regular2",
+      "name": "令和8年第2回定例会（5月）",
+      "type": "定例会",
+      "status": "held",
+      "bills": [
+        {
+          "id": "2026-05-regular2-44",
+          "number": "町長提出第44号",
+          "title": "専決処分の承認について（愛川町税条例の一部を改正する条例の制定について）",
+          "result": "原案承認",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "地方税法等の一部改正に伴い、軽自動車税環境性能割を廃止し、軽自動車税種別割の名称を単に「軽自動車税」に整理する改正を専決処分したもの。施行期日は令和8年4月1日（議会だより190号2ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-45",
+          "number": "町長提出第45号",
+          "title": "専決処分の承認について（愛川町国民健康保険税条例の一部を改正する条例の一部を改正する条例の制定について）",
+          "result": "原案承認",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対3",
+          "summary": "地方税法施行令の一部改正に伴い、国民健康保険税の基礎課税額に係る課税限度額を引き上げ、子ども・子育て支援納付金課税額に係る課税限度額を新設するとともに、低所得者の軽減措置拡大のため5割軽減・2割軽減の対象世帯に係る軽減判定所得基準を見直す改正を専決処分したもの。施行期日は公布の日（議会だより190号2ページ）。反対は日本共産党愛川町議員団の3議員（同4ページ会派議決一覧）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-46",
+          "number": "町長提出第46号",
+          "title": "愛川町行政手続条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "行政手続法の一部改正に伴い、国の手続きにおける不利益処分に係る通知をインターネットによる閲覧等で確認できるようにする見直しを踏まえ、町の手続きにおける不利益処分に係る通知の規定を改正するもの。施行期日は公布の日（議会だより190号2ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-47",
+          "number": "町長提出第47号",
+          "title": "専決処分の承認について（令和8年度愛川町一般会計補正予算（第1号））",
+          "result": "原案承認",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "歳入歳出予算の総額にそれぞれ675万6千円を追加し、一般会計の総額を158億1,575万6千円とした。3月25日に町議会議員1名が辞職したことに伴い、6月14日執行予定の町長選挙に合わせて町議会議員補欠選挙を実施するための選挙執行経費を専決処分したもの（議会だより190号2ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-48",
+          "number": "町長提出第48号",
+          "title": "令和8年度愛川町一般会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "歳入歳出予算の総額にそれぞれ8,781万1千円を増額し、一般会計の総額を159億356万7千円とした。主な内容は、新規就農者育成総合対策事業費補助金を活用した新規就農者への農業機械初期投資に係る導入支援補助、6次産業化施設整備事業費補助金を活用した町内畜産事業者への農畜産物加工・販売施設整備支援補助、医療的ケアが必要となる児童が通う小学校への看護介助員の配置、一般コミュニティ助成事業助成金を活用したコミュニティ活動備品整備への補助（議会だより190号2ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-49",
+          "number": "町長提出第49号",
+          "title": "財産の取得について（塵芥収集車購入）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "美化プラントに配備している塵芥収集車を更新するもの。取得価格1,064万4,177円、納入者は株式会社モリタエコノス神奈川支店、納入期限は令和9年3月15日（議会だより190号3ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-50",
+          "number": "町長提出第50号",
+          "title": "財産の取得について（高規格救急車購入）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "半原分署に配備している高規格救急車を更新するもの。取得価格2,549万8,000円、納入者は神奈川トヨタ自動車株式会社特販部、納入期限は令和9年3月31日（議会だより190号3ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-51",
+          "number": "町長提出第51号",
+          "title": "財産の取得について（高規格救急車救急資器材購入）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "高規格救急車に積載する救急資器材を購入するもの。取得価格1,324万700円、納入者は株式会社ワコー商事、納入期限は令和9年3月31日（議会だより190号3ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-52",
+          "number": "町長提出第52号",
+          "title": "町道路線の認定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "町道として管理する必要が生じた1路線について認定するもの（議会だより190号3ページ）。路線名は未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-53",
+          "number": "町長提出第53号",
+          "title": "愛川町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "非常勤消防団員等に係る損害補償の基準を定める政令の一部改正に伴い、葬祭補償の定額部分の額が引き上げられたことから所要の改正を行うもの。施行期日は公布の日（議会だより190号2ページ）。3月定例会の町長提出第9号とは別の改正。提出予定議案一覧表（gian2026-02.pdf）にはなく、会期中の追加議案（議会だより190号2ページ日程表の5月29日「町長提出議案（追加）の説明、質疑、討論、採決」）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+        },
+        {
+          "id": "2026-05-regular2-item11",
+          "number": "報告第1号",
+          "title": "継続費繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "提出予定議案一覧表の報告事項。内容の詳細は未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-02.pdf"
+        },
+        {
+          "id": "2026-05-regular2-item12",
+          "number": "報告第2号",
+          "title": "繰越明許費繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "提出予定議案一覧表の報告事項。内容の詳細は未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-02.pdf"
+        },
+        {
+          "id": "2026-05-regular2-item13",
+          "number": "報告第3号",
+          "title": "公共下水道事業会計予算繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "提出予定議案一覧表の報告事項。内容の詳細は未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-02.pdf"
+        },
+        {
+          "id": "2026-05-regular2-item14",
+          "number": "報告第4号",
+          "title": "水道事業会計予算繰越計算書について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "提出予定議案一覧表の報告事項。内容の詳細は未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-02.pdf"
+        },
+        {
+          "id": "2026-05-regular2-item15",
+          "number": "陳情第3号",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和8年4月27日受理。陳情者は公益社団法人神奈川県地方自治研究センター理事長佐野充氏。委員会付託されず机上配付となった（公式陳情結果表・議会だより190号4ページ）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0805chinnjyoushinnsakekka.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "井上博明",
+          "kind": "一般質問",
+          "topic": "中学校部活動の地域移行について／町立田代保育園跡地の利活用について／災害時における水の確保について／空き家対策について",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "中学校部活動の地域移行についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n町立田代保育園跡地の利活用についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n災害時における水の確保についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n空き家対策についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "茅孝之",
+          "kind": "一般質問",
+          "topic": "若年期からの認知症予防について",
+          "faction": "令和あいかわ",
+          "questionSummary": "若年期からの認知症予防についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "鈴木信一",
+          "kind": "一般質問",
+          "topic": "すべての有権者に選挙権を保障する取り組みについて／補聴器購入費助成の拡充について",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "視覚障害者への選挙公報と、期日前投票所を増設する考えを問うた。\n補聴器購入費助成の拡充についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "花上功",
+          "kind": "一般質問",
+          "topic": "本町の小中学校の将来について",
+          "faction": "愛川の新時代",
+          "questionSummary": "児童生徒数の将来推計、学校施設の老朽化の中での小中学校の統廃合や学区再編の検討、地域や保護者の意見を反映しながら学校のあり方を検討する方法を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "佐藤りえ",
+          "kind": "一般質問",
+          "topic": "急増する子どもの暴力行為について",
+          "faction": "公明党",
+          "questionSummary": "本町における小学生の暴力行為の現状と発生時の対応、学校現場における未然防止策、教職員の対応力の向上を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "岸上敦子",
+          "kind": "一般質問",
+          "topic": "地域包括ケアシステムの推進について／2027年国際園芸博覧会開催による本町の魅力発信等について",
+          "faction": "公明党",
+          "questionSummary": "地域包括ケアシステムの推進についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n2027年国際園芸博覧会開催による本町の魅力発信等についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "阿部隆之",
+          "kind": "一般質問",
+          "topic": "コミュニティ・スクールと地域学校協働活動について",
+          "faction": "令和あいかわ",
+          "questionSummary": "コミュニティ・スクールと地域学校協働活動についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "井出一己",
+          "kind": "一般質問",
+          "topic": "こども参加型の社会づくりについて",
+          "faction": "公明党",
+          "questionSummary": "こども参加型の社会づくりについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "熊坂健太郎",
+          "kind": "一般質問",
+          "topic": "多文化共生について",
+          "faction": "愛川の新時代",
+          "questionSummary": "多文化共生についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        },
+        {
+          "member": "渡辺基",
+          "kind": "一般質問",
+          "topic": "受援計画について",
+          "faction": "愛川の新時代",
+          "questionSummary": "受援計画についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+        }
+      ],
+      "startDate": "2026-05-19",
+      "endDate": "2026-05-29",
+      "overview": "会期11日間。町長選挙のため通常の6月から前倒しして開催された。町長提出第44〜53号の10件、報告4件、陳情1件（机上配付）を審議し、議案は全て可決された。国民健康保険税条例の専決処分承認（第45号）は賛成9・反対3と意見が分かれた。一般質問は10人。",
+      "notes": "審議結果は公式「令和8年審議結果」PDFと議会だより第190号による。第45号について議会だより本文は賛成10人と記すが、公式審議結果PDFと同号の議員別表は賛成9・反対3のため、こちらを採用した。財産取得議案の納入者名等は議会だよりの目視読み取りによる。",
+      "sourceUrls": [
+        "https://www.town.aikawa.kanagawa.jp/assembly/kouhou/gikai_dayori/17737.html",
+        "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori1903.pdf"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会（9月）",
+      "type": "定例会",
+      "status": "held",
+      "bills": [
+        {
+          "id": "2026-09-regular3-54",
+          "number": "町長提出第54号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "齊郷浩之氏を任命（任期満了に伴う）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-55",
+          "number": "町長提出第55号",
+          "title": "愛川町基金条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "企業版ふるさと納税寄附金を次年度以降へ充当できるよう、まち・ひと・しごと創生総合戦略関係基金を新設する等。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-56",
+          "number": "町長提出第56号",
+          "title": "愛川町公共下水道事業の設置等に関する条例及び愛川町水道事業の設置等に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "地方自治法改正に伴う条文繰り下げ等。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-57",
+          "number": "町長提出第57号",
+          "title": "令和7年度愛川町一般会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "歳入170億8,069万7千円、歳出160億9,925万6千円。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-58",
+          "number": "町長提出第58号",
+          "title": "令和7年度愛川町国民健康保険特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3（議会だより191号の表記に基づく）",
+          "summary": "歳入43億6,877万4千円、歳出43億3,360万3千円。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-59",
+          "number": "町長提出第59号",
+          "title": "令和7年度愛川町後期高齢者医療特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3（議会だより191号の表記に基づく）",
+          "summary": "歳入7億8,921万8千円、歳出7億5,033万7千円。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-60",
+          "number": "町長提出第60号",
+          "title": "令和7年度愛川町介護保険特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "歳入37億9,194万3千円、歳出36億8,802万5千円。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-61",
+          "number": "町長提出第61号",
+          "title": "令和7年度愛川町公共下水道事業会計剰余金の処分及び決算の認定について",
+          "result": "可決及び認定",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "収入16億3,591万3千円、支出20億2,764万3千円（議会だより191号表記）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-62",
+          "number": "町長提出第62号",
+          "title": "令和7年度愛川町水道事業会計剰余金の処分及び決算の認定について",
+          "result": "可決及び認定",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "収入8億1,724万8千円、支出9億6,498万6千円（議会だより191号表記）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-63",
+          "number": "町長提出第63号",
+          "title": "令和8年度愛川町一般会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "中学校給食費支援、省エネ家電買替補助の再実施、観光・産業連携拠点づくり等。追加額・総額は議会だよりPDF抽出が乱れ未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-64",
+          "number": "町長提出第64号",
+          "title": "令和8年度愛川町国民健康保険特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-65",
+          "number": "町長提出第65号",
+          "title": "令和8年度愛川町介護保険特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-66",
+          "number": "町長提出第66号",
+          "title": "令和8年度愛川町公共下水道事業会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-67",
+          "number": "町長提出第67号",
+          "title": "令和8年度愛川町一般会計補正予算（第4号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "金額・内容は未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-68",
+          "number": "町長提出第68号",
+          "title": "工事請負契約の締結について（令和8年度中津工業団地第1号公園テニスコート改修工事）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "契約金額・相手方は議会だよりPDF抽出が乱れ未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-69",
+          "number": "町長提出第69号",
+          "title": "損害賠償額の決定について（施設管理の瑕疵に係る損害賠償）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "summary": "半原老人福祉センター敷地内の倒木が宮ヶ瀬ダム放流警報局の支柱等を破損した件の修理費用負担。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item17",
+          "number": "陳情第4号",
+          "title": "ｍＲＮＡワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item18",
+          "number": "陳情第6号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びにゆきとどいた教育の実現を求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item19",
+          "number": "陳情第9号",
+          "title": "国に対し、ＯＴＣ類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item20",
+          "number": "陳情第10号",
+          "title": "インボイス制度の廃止並びに8割特例及び2割特例を縮小・廃止しないよう求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item21",
+          "number": "陳情第11号",
+          "title": "消費税率を一律5％以下への引き下げを求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item22",
+          "number": "陳情第12号",
+          "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "summary": "公式サイトに、議会だより191号9ページの熊坂議員の賛否表記に誤りがありPDFは訂正済みとの注記あり。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item23",
+          "number": "陳情第13号",
+          "title": "地方税財政制度における新たな行政課題への的確な対応を求める意見書を国に提出することを求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item24",
+          "number": "委員会提出第1号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びにゆきとどいた教育の実現を求める意見書の提出について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item25",
+          "number": "議員提出第2号",
+          "title": "特別自治市制度に関する十分な議論を尽くすことを求める意見書の提出について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item26",
+          "number": "議員提出第3号",
+          "title": "非核三原則の尊重と堅持を求める意見書の提出について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item27",
+          "number": "議員提出第4号",
+          "title": "地方税財政制度における新たな行政課題への的確な対応を求める意見書の提出について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "意見が分かれた（議員別賛否は議会だより191号に掲載。賛否人数は抽出で確認できず）",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item28",
+          "number": "陳情第5号",
+          "title": "町内における奥山再生推進についての陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和8年6月10日受理（やまびこの会）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item29",
+          "number": "陳情第7号",
+          "title": "令和9年度における「障害者の医療費助成制度」についての陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和8年8月4日受理（神奈川県腎友会）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        },
+        {
+          "id": "2026-09-regular3-item30",
+          "number": "陳情第8号",
+          "title": "令和9年度における「透析患者の通院への助成」についての陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和8年8月4日受理（神奈川県腎友会）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "井上博明",
+          "kind": "一般質問",
+          "topic": "茅町長の政治姿勢について／中学校部活動の地域移行について／県道54号（相模原愛川）について／都市公園の整備について",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "町長自身が描く町の将来像、「トップセールスによる企業版ふるさと納税の拡充」をはじめ30項目を超える目標のうち最優先とする課題と取り組み、半原水源地跡地の利活用に係る町長の考えを問うた。\n中学校部活動の地域移行についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n宮原用水路における県と連携した歩道整備の取り組み状況と、桜坂の中間地点で法面が下がり路面に亀裂が生じている箇所の改修予定・内容を問うた。\n都市公園の整備についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "阿部隆之",
+          "kind": "一般質問",
+          "topic": "10年後の町民生活について／ピロリ菌感染対策事業について／複合化・複雑化する生活課題への相談支援体制について",
+          "faction": "令和あいかわ",
+          "questionSummary": "10年後の町民生活についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\nピロリ菌感染対策事業についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n複合化・複雑化する生活課題への相談支援体制についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "渡辺基",
+          "kind": "一般質問",
+          "topic": "役場庁舎建て替えにについて／読書環境の整備について／町公共施設個別施設計画に基づく施設再編と環境整備について",
+          "faction": "愛川の新時代",
+          "questionSummary": "役場庁舎建て替えにについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n図書館機能の充実、電子図書館の利用実態、読書普及活動の推進状況を問うた。\n個別施設計画に基づく施設再編の推進体制と決断、旧耐震施設における対応と急迫する環境整備への財政的支援を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "花上功",
+          "kind": "一般質問",
+          "topic": "老人福祉センターの検討状況について／町内循環バスの見直しについて",
+          "faction": "令和あいかわ",
+          "questionSummary": "老人福祉センターの検討状況についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n町内循環バスの見直しについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "鈴木信一",
+          "kind": "一般質問",
+          "topic": "学校体育館にエアコンを早期設置する考えについて／中学校給食の無償化の考えについて／町内循環バスの利用促進の考えについて／物価高騰対策として地域振興券を発行する考えについて",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "学校体育館にエアコンを早期設置する考えについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n中学校給食の無償化の考えについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n町内循環バスの利用促進の考えについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n物価高騰対策として地域振興券を発行する考えについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "太田正信",
+          "kind": "一般質問",
+          "topic": "学校体育館へのエアコン早期整備について",
+          "faction": "令和あいかわ",
+          "questionSummary": "学校体育館へのエアコン早期整備についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "岸上敦子",
+          "kind": "一般質問",
+          "topic": "公共ストックの適正配置と有効活用について／おくやみ手続き支援の充実について／子どもの予防接種環境の充実について",
+          "faction": "公明党",
+          "questionSummary": "公共ストックの適正配置と有効活用についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\nおくやみ手続き支援の充実についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n子どもの予防接種環境の充実についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "井出一己",
+          "kind": "一般質問",
+          "topic": "GIGA端末機更新について／ネーミングライツ導入の考えについて",
+          "faction": "公明党",
+          "questionSummary": "GIGA端末機更新についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\nネーミングライツ導入の考えについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "佐藤りえ",
+          "kind": "一般質問",
+          "topic": "地域資源を活用した防災対策について／児童の熱中症対策について",
+          "faction": "公明党",
+          "questionSummary": "地域資源を活用した要配慮者の避難支援と、地域福祉施設との連携を問うた。\n児童の熱中症対策についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        },
+        {
+          "member": "熊坂健太郎",
+          "kind": "一般質問",
+          "topic": "ホテル誘致について／JA県央愛川とJA厚木の合併に伴う町の認識について",
+          "faction": "愛川の新時代",
+          "questionSummary": "ホテル誘致についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\nJA県央愛川とJA厚木の合併に伴う町の認識についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+        }
+      ],
+      "startDate": "2026-08-31",
+      "endDate": "2026-09-25",
+      "overview": "会期26日間。令和7年度決算認定を中心に町長提出第54〜69号（16件）、陳情7件（委員会付託）、委員会提出第1号、議員提出第2〜4号を審議。一般質問は10人（9月2日6人・3日4人）。意見書4件（義務教育財源、特別自治市、非核三原則、地方税財政）を国へ提出した。茅大夢町長就任後初の決算議会。全会計決算合計は歳入284億8,378万5千円、歳出278億3,384万3千円（議会だより191号）。",
+      "notes": "議決一覧は議会だより191号8〜9ページによる。決算討論では令和あいかわ・阿部隆之議員、公明党・井出一己議員、日本共産党・小林敬子議員、愛川の新時代・熊坂健太郎議員が全議案賛成の討論を行い、経常収支比率の改善、実質単年度収支の黒字、地方債残高の減少、財政調整基金の積み増し等を評価しつつ、将来負担・公共施設維持・職員体制等への要望が出された（議会だより191号要旨。数値の一部は抽出が乱れたため本文には載せていない）。出納検査・定期監査報告3件、常任委員会・議会運営委員会委員の選任も行われた。",
+      "sourceUrls": [
+        "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/nittei/reiwa6_3/17608.html",
+        "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf",
+        "https://www.town.aikawa.kanagawa.jp/assembly/kouhou/gikai_dayori/17737.html"
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年第4回定例会（12月）",
+      "type": "定例会",
+      "status": "held",
+      "bills": [
+        {
+          "id": "2026-12-regular4-70",
+          "number": "町長提出第70号",
+          "title": "愛川町職員の給与に関する条例及び愛川町一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-71",
+          "number": "町長提出第71号",
+          "title": "愛川町長等常勤の特別職の給与に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-72",
+          "number": "町長提出第72号",
+          "title": "愛川町税条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-73",
+          "number": "町長提出第73号",
+          "title": "愛川町国民健康保険条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-74",
+          "number": "町長提出第74号",
+          "title": "愛川町火災予防条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-75",
+          "number": "町長提出第75号",
+          "title": "令和8年度愛川町一般会計補正予算（第5号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成12・反対1",
+          "summary": "補正額・内容は未確認（議会だより192号未発行のため）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-76",
+          "number": "町長提出第76号",
+          "title": "令和8年度愛川町国民健康保険特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-77",
+          "number": "町長提出第77号",
+          "title": "令和8年度愛川町後期高齢者医療特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成10・反対3",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-78",
+          "number": "町長提出第78号",
+          "title": "令和8年度愛川町介護保険特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-79",
+          "number": "町長提出第79号",
+          "title": "令和8年度愛川町公共下水道事業会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-80",
+          "number": "町長提出第80号",
+          "title": "令和8年度愛川町水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-81",
+          "number": "町長提出第81号",
+          "title": "損害賠償額の決定について（物損事故に係る損害賠償）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "summary": "事故の内容・賠償額は未確認。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-item13",
+          "number": "議員提出第5号",
+          "title": "愛川町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "起立全員",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-item14",
+          "number": "陳情第14号",
+          "title": "国に対し、ＯＴＣ類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和8年10月16日受理。陳情者は神奈川土建一般労働組合厚木支部執行委員長高橋政雄氏。委員会付託されず机上配付（公式陳情結果表）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaitinnjoukekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-item15",
+          "number": "陳情第15号",
+          "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和8年10月30日受理。陳情者は神奈川県医療労働組合連合会執行委員長川村奈緒美氏。委員会付託されず机上配付（公式陳情結果表）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaitinnjoukekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-item16",
+          "number": "陳情第16号",
+          "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める陳情",
+          "result": "机上配付",
+          "detailStatus": "pending",
+          "vote": "採決なし",
+          "summary": "令和8年10月30日受理。陳情者は神奈川県医療労働組合連合会執行委員長川村奈緒美氏。委員会付託されず机上配付（公式陳情結果表）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaitinnjoukekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-item17",
+          "number": "陳情第17号",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対5",
+          "summary": "令和8年11月6日受理。陳情者は神奈川私学助成をすすめる会代表長谷川正利氏。教育民生常任委員会に付託され採択（公式陳情結果表・審議結果PDF）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-item18",
+          "number": "陳情第18号",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "vote": "賛成3・反対10",
+          "summary": "令和8年11月6日受理。陳情者は神奈川私学助成をすすめる会代表長谷川正利氏。教育民生常任委員会に付託され不採択（公式陳情結果表・審議結果PDF）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        },
+        {
+          "id": "2026-12-regular4-item19",
+          "number": "議員提出第6号",
+          "title": "国に私学助成の拡充を求める意見書の提出について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対5",
+          "summary": "陳情第17号の採択を受けて提出された意見書。2026年4月から就学支援金制度の所得制限が撤廃され私立高校生にも45万7,200円が支給される一方、施設整備費・入学金等の学費負担の自治体間格差や経常費助成の不足を指摘し、私学助成の一層の増額を要望する内容。令和8年12月11日付で内閣総理大臣・財務大臣・文部科学大臣・総務大臣宛てに提出（公式意見書PDF）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "花上功",
+          "kind": "一般質問",
+          "topic": "宮原用水の今後のあり方について／宮沢川の治水対策について",
+          "faction": "令和あいかわ",
+          "questionSummary": "宮原用水の今後のあり方についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n宮沢川の治水対策についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "鈴木信一",
+          "kind": "一般質問",
+          "topic": "歩道整備の取組みについて／介護保険について／ゼロカーボンシティ宣言に基づくロードマップ作成の考えについて",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "歩道整備の取組みについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n介護保険についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\nゼロカーボンシティ宣言に基づくロードマップ作成の考えについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "井上博明",
+          "kind": "一般質問",
+          "topic": "新年度の行財政運営について／防災対策について／障がい者の就労支援の取り組みについて／町内商店街の街路灯の在り方について",
+          "faction": "日本共産党愛川町議員団",
+          "questionSummary": "予算編成方針の大要、重点取組課題に公約をどのように反映するのか、新年度の財政見通しを問うた。\n防災訓練の評価と課題、災害時要援護者への取り組みを問うた。\n障がい者の就労支援の取り組みについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n町内商店街の街路灯の在り方についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "茅孝之",
+          "kind": "一般質問",
+          "topic": "生成AIを活用したまちづくりについて",
+          "faction": "令和あいかわ",
+          "questionSummary": "生成AIを活用したまちづくりについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "阿部隆之",
+          "kind": "一般質問",
+          "topic": "定期借地権等を活用した町有地の有効活用について",
+          "faction": "令和あいかわ",
+          "questionSummary": "定期借地権等を活用した町有地の有効活用についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "渡辺基",
+          "kind": "一般質問",
+          "topic": "勤怠管理システムについて／こども家庭センターについて／自治会支援条例の制定について",
+          "faction": "愛川の新時代",
+          "questionSummary": "導入からの効果と運用上の課題を問うた。\n相談件数と支援実績、今後の機能強化策を問うた。\n自治会支援条例の制定についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "岸上敦子",
+          "kind": "一般質問",
+          "topic": "こども性暴力防止法（日本版DBS）について／母子保健事業のデジタル化に向けた取り組みについて",
+          "faction": "公明党",
+          "questionSummary": "こども性暴力防止法（日本版DBS）についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n母子保健事業のデジタル化に向けた取り組みについてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "佐藤りえ",
+          "kind": "一般質問",
+          "topic": "5歳児健診の推進について／がん患者のアピアランスケア支援の充実について",
+          "faction": "公明党",
+          "questionSummary": "5歳児健診の推進についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\nがん患者のアピアランスケア支援の充実についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "太田正信",
+          "kind": "一般質問",
+          "topic": "教育環境の充実と学力向上について／空き家の利活用と若者・子育て世代の定住促進について",
+          "faction": "令和あいかわ",
+          "questionSummary": "教育環境の充実と学力向上についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n空き家の利活用と若者・子育て世代の定住促進についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "井出一己",
+          "kind": "一般質問",
+          "topic": "持続可能な公共施設に向けた「包括管理業務」の導入検討について／子供が安心して過ごせる「第3の居場所づくり」について",
+          "faction": "公明党",
+          "questionSummary": "持続可能な公共施設に向けた「包括管理業務」の導入検討についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n本町における「第3の居場所」を必要とする子供たちの現状と、子供たちが安心して過ごせる環境（居場所）の確保・今後の取り組みを問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        },
+        {
+          "member": "熊坂健太郎",
+          "kind": "一般質問",
+          "topic": "ごみ集積所における不法投棄対策について／職員の懲戒処分について",
+          "faction": "愛川の新時代",
+          "questionSummary": "ごみ集積所における不法投棄対策についてについて、町の考え・取り組みを問うた（公式一般質問項目による）。\n今回の戒告処分に対する町の認識、再発防止策、愛川町職員懲戒処分等の公表基準を問うた。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+        }
+      ],
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "overview": "会期11日間。町長提出第70〜81号（条例5件・予算6件・損害賠償額の決定1件）、議員提出2件、陳情5件を審議した。一般会計補正予算（第5号）は賛成12・反対1、後期高齢者医療補正予算は賛成10・反対3、私学助成拡充を求める意見書は賛成8・反対5で可決され、神奈川県への私学助成拡充を求める陳情は不採択となった。一般質問は11人。",
+      "notes": "審議結果は公式「令和8年審議結果」「請願・陳情結果」「可決された意見書・決議」の各PDFによる。各議案の要旨と議員別・会派別賛否は議会だより次号（第192号）未発行のため未確認で、推測で補っていない。",
+      "sourceUrls": [
+        "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/nittei/reiwa6_3/19154.html",
+        "https://www.komei.or.jp/km/aikawa-kishigami-atsuko/2026/12/01/%e6%84%9b%e5%b7%9d%e7%94%ba%e8%ad%b0%e4%bc%9a%e5%ae%9a%e4%be%8b%e4%bc%9a%e5%88%9d%e6%97%a5/",
+        "https://www.town.aikawa.kanagawa.jp/assembly/schedule/kekka/kekka/17652.html"
+      ]
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年第1回定例会（3月予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "bills": [],
+      "questions": [],
+      "overview": "未開催。公式サイトで日程は確認できなかった（2026年12月15日時点）。定例会は原則3月・6月・9月・12月の年4回と条例で定められている。",
+      "notes": "日程が公表され次第、開会日・閉会日を補うこと。",
+      "sourceUrls": [
+        "https://www.town.aikawa.kanagawa.jp/assembly/schedule/nittei/17610.html"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "name": "山中正樹",
+      "role": "議長",
+      "faction": "愛川の新時代",
+      "note": "令和7年10月15日の臨時会で議長に就任（公式「議長の部屋」）。"
+    },
+    {
+      "name": "小林敬子",
+      "role": "副議長",
+      "faction": "日本共産党愛川町議員団",
+      "note": "令和7年10月15日の臨時会で副議長に就任（公式「議長の部屋」）。"
+    },
+    {
+      "name": "阿部隆之",
+      "role": "会派代表者／総務建設常任委員会委員長",
+      "faction": "令和あいかわ",
+      "note": "会派別名簿（令和8年8月24日現在）・常任委員会委員名簿（同年8月31日現在）。"
+    },
+    {
+      "name": "茅孝之",
+      "faction": "令和あいかわ"
+    },
+    {
+      "name": "花上功",
+      "role": "総務建設常任委員会副委員長",
+      "faction": "令和あいかわ",
+      "note": "令和8年6月19日時点の会派構成では愛川の新時代とされていたが、同年8月24日現在の公式会派別名簿では令和あいかわ。"
+    },
+    {
+      "name": "太田正信",
+      "faction": "令和あいかわ",
+      "note": "茅大夢議員の辞職に伴う補欠選挙で当選し、任期は令和8年6月15日から令和9年10月14日まで。"
+    },
+    {
+      "name": "岸上敦子",
+      "role": "会派代表者／議会運営委員会委員長",
+      "faction": "公明党"
+    },
+    {
+      "name": "井出一己",
+      "faction": "公明党"
+    },
+    {
+      "name": "佐藤りえ",
+      "role": "議会運営委員会委員",
+      "faction": "公明党"
+    },
+    {
+      "name": "鈴木信一",
+      "role": "会派代表者／議会運営委員会副委員長",
+      "faction": "日本共産党愛川町議員団"
+    },
+    {
+      "name": "井上博明",
+      "role": "教育民生常任委員会委員長",
+      "faction": "日本共産党愛川町議員団"
+    },
+    {
+      "name": "渡辺基",
+      "role": "会派代表者",
+      "faction": "愛川の新時代"
+    },
+    {
+      "name": "熊坂健太郎",
+      "role": "広報広聴常任委員会委員長",
+      "faction": "愛川の新時代"
+    },
+    {
+      "name": "小島総一郎",
+      "faction": "無会派",
+      "note": "公式会派別名簿（令和8年8月24日現在）に「会派に所属していません」と明記。"
+    }
+  ],
+  "memberNote": "定数14人。令和8年8月24日現在の公式会派別名簿では令和あいかわ4人・公明党3人・日本共産党愛川町議員団3人・愛川の新時代3人・無会派1人の計14人で欠員なし。ただし茅大夢議員が令和8年3月に辞職して町長選挙に臨み、同年6月14日の補欠選挙で太田正信議員が当選（任期6月15日〜令和9年10月14日）するまでは欠員1だった。茅大夢氏は同年6月29日に町長就任。議員任期は令和5年10月15日〜令和9年10月14日（太田議員は残任期間）。",
+  "sources": [
+    {
+      "label": "愛川町議会トップ",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/index.html"
+    },
+    {
+      "label": "令和8年議会日程",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/schedule/nittei/17610.html"
+    },
+    {
+      "label": "令和8年第1回定例会日程表",
+      "url": "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/nittei/reiwa6_3/17606.html"
+    },
+    {
+      "label": "令和8年第3回定例会日程表",
+      "url": "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/nittei/reiwa6_3/17608.html"
+    },
+    {
+      "label": "令和8年第4回定例会日程表",
+      "url": "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/nittei/reiwa6_3/19154.html"
+    },
+    {
+      "label": "令和8年審議結果のお知らせ",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/schedule/kekka/kekka/17652.html"
+    },
+    {
+      "label": "令和8年第1回（3月）定例会 議案審議結果（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+    },
+    {
+      "label": "令和8年第1回定例会 提出予定議案一覧表（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-01.pdf"
+    },
+    {
+      "label": "議会だよりあいかわ（令和8年発行分）",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/kouhou/gikai_dayori/17737.html"
+    },
+    {
+      "label": "議会だより第188号（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori188web1.pdf"
+    },
+    {
+      "label": "議会だより第189号（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
+    },
+    {
+      "label": "議会だより第190号（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori1903.pdf"
+    },
+    {
+      "label": "議会だより第191号（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori191web.pdf"
+    },
+    {
+      "label": "令和8年各定例会の一般質問項目",
+      "url": "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/shitsumon/17741.html"
+    },
+    {
+      "label": "タウンニュース「愛川町議会 補正予算を可決 物価高対策を柱に」",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/townnews/region/townnews-821875"
+    },
+    {
+      "label": "令和8年第1回定例会一般質問項目PDF",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
+    },
+    {
+      "label": "令和8年第2回定例会一般質問項目PDF",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR806.pdf"
+    },
+    {
+      "label": "令和8年第3回定例会一般質問項目PDF",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/ippansitumonR809.pdf"
+    },
+    {
+      "label": "令和8年第4回定例会一般質問項目PDF",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai4kaiteireikaiippansitumon.pdf"
+    },
+    {
+      "label": "会派別名簿（令和8年8月24日現在）",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/syoukai/6505.html"
+    },
+    {
+      "label": "議長の部屋（山中正樹議長・小林敬子副議長、令和7年10月15日就任）",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/syoukai/6503.html"
+    },
+    {
+      "label": "愛川町議会議員名簿（令和8年8月31日現在）PDF",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/giinmeiboR080831.pdf"
+    },
+    {
+      "label": "常任委員会委員名簿（令和8年8月31日現在）",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/syoukai/6507.html"
+    },
+    {
+      "label": "議会運営委員会委員名簿（令和8年8月31日現在）",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/syoukai/6506.html"
+    },
+    {
+      "label": "愛川町教育委員会3月定例会会議録（学校給食無償化の答弁報告）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/25/20260324teireikai.pdf"
+    },
+    {
+      "label": "広報あいかわ（町長・町議補欠選挙結果、太田正信議員の任期）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/763-2.pdf"
+    },
+    {
+      "label": "令和8年第2回定例会審議結果（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/r8dai2kaiteireikaisingikekka.pdf"
+    },
+    {
+      "label": "令和8年第4回定例会審議結果（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf"
+    },
+    {
+      "label": "令和8年第2回定例会 陳情結果表（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0805chinnjyoushinnsakekka.pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 陳情結果表（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaitinnjoukekka.pdf"
+    },
+    {
+      "label": "令和8年請願・陳情結果（公式ページ）",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/schedule/kekka/tinzyoukekka/18480.html"
+    },
+    {
+      "label": "令和8年に可決された意見書・決議（公式ページ）",
+      "url": "https://www.town.aikawa.kanagawa.jp/assembly/schedule/kekka/ikensyo/18079.html"
+    },
+    {
+      "label": "国に私学助成の拡充を求める意見書（PDF、令和8年12月11日）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/sigakujosei.pdf"
+    },
+    {
+      "label": "令和8年第2回愛川町議会定例会提出予定議案一覧表（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-02.pdf"
+    }
+  ]
+}
