@@ -1,0 +1,38 @@
+name: unpack-aikawa
+on:
+  push:
+    branches: [develop]
+    paths: [aikawa-site.zip]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - name: Unpack zip and push
+        run: |
+          set -eux
+          cp .github/workflows/ci.yml /tmp/ci.yml.bak
+          rm -rf /tmp/unpack && mkdir -p /tmp/unpack
+          unzip -q -o aikawa-site.zip -d /tmp/unpack
+          ls -la /tmp/unpack
+          SRC=/tmp/unpack
+          if [ -d /tmp/unpack/repo ]; then SRC=/tmp/unpack/repo; fi
+          rsync -a --exclude='.git/' --exclude='aikawa-site.zip' "$SRC"/ ./
+          mkdir -p .github/workflows
+          cp /tmp/ci.yml.bak .github/workflows/ci.yml
+          rm -f aikawa-site.zip .github/workflows/_unpack-aikawa.yml
+          echo "ready count:"
+          grep -R -o '"ready"' --include='seed.json' . | wc -l || true
+          echo "pending count:"
+          grep -R -o '"pending"' --include='seed.json' . | wc -l || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "詳しい版20件ready化を反映（zip展開）"
+          git push origin HEAD:develop
