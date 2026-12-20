@@ -10,33 +10,35 @@
       "bills": [
         {
           "id": "2026-01-extra1-item1",
-          "number": "未確認",
-          "title": "愛川町水道事業給水条例の一部改正（正式件名未確認）",
-          "result": "可決",
-          "detailStatus": "pending",
-          "vote": "全会一致",
+          "number": "町長提出第1号",
+          "title": "愛川町水道事業給水条例の一部を改正する条例の制定について",
+          "result": "原案可決",
+          "detail": "令和8年1月15日に開かれた第1回臨時会（1月臨時会）に、町長提出議案第1号として提出された条例改正です。議会だより第188号（令和8年2月15日発行）によると、令和6年に発生した能登半島地震を踏まえ、災害時等の円滑な復旧を目的として、他市町村長等の指定を受けた指定工事事業者も給水装置工事を実施できるようにする所要の改正を行うものです。施行期日は公布の日とされています。\n同号は賛成全員で可決されたと伝えています。質疑・討論の具体的な内容は同号では確認できませんでした。",
+          "detailStatus": "ready",
+          "vote": "起立全員",
           "summary": "災害時等に他市町村の指定工事事業者も給水装置工事を実施できるようにする改正。能登半島地震を踏まえたもの（議会だより188号）。",
           "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori188web1.pdf"
         },
         {
           "id": "2026-01-extra1-item2",
-          "number": "未確認",
+          "number": "町長提出第2号",
           "title": "令和7年度愛川町一般会計補正予算（第6号）",
-          "result": "可決",
-          "detailStatus": "pending",
-          "vote": "全会一致",
-          "summary": "国の物価高騰対応重点支援地方創生臨時交付金を活用。小中学校給食費1〜3月分全額補助3,289万5千円、保育園・幼稚園園児1人計13,500円の給食費相当補助、ひとり親世帯（児童扶養手当受給）1世帯2万円、省エネ家電買替最大5万円補助（事業費1,000万円）、畜産飼料・認定農業者肥料補助、福祉施設・病院・集会所の光熱費支援等。",
-          "sourceUrl": "https://topics.smt.docomo.ne.jp/amp/article/townnews/region/townnews-821875"
+          "result": "原案可決",
+          "detail": "令和8年1月15日の第1回臨時会に、町長提出議案第2号として提出された令和7年度一般会計補正予算（第6号）です。議会だより第188号によると、歳入歳出予算の総額にそれぞれ3億9,305万5千円を追加し、一般会計の総額を160億1,503万7千円とするものです。\n主な内容として同号が挙げるのは、地球温暖化対策等を目的に町内の販売店等で省エネ基準達成率100パーセント以上の一般家庭用エアコンや冷蔵庫に買い替えた場合の購入費補助や、町立保育園又は民間保育施設に通園する園児の給食費のうち令和8年1月から3月分について1か月あたり4,500円を補助するための増額です。同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
+          "vote": "起立全員",
+          "summary": "歳入歳出予算の総額にそれぞれ3億9,305万5千円を追加し、一般会計の総額を160億1,503万7千円とする補正。省エネ基準達成率100%以上のエアコン・冷蔵庫への買替購入費補助、保育園・民間保育施設の園児給食費（令和8年1〜3月分、1か月あたり4,500円）補助の増額など（議会だより188号）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori188web1.pdf"
         }
       ],
       "questions": [],
       "startDate": "2026-01-15",
       "endDate": "2026-01-15",
       "overview": "会期1日間。物価高騰対策に係る補正予算など2議案をいずれも全会一致で可決した。",
-      "notes": "議案番号は公式資料で確認できなかったため「未確認」としている（3月定例会は町長提出第3号から始まる）。",
+      "notes": "議案番号・件名・議決結果は公式「令和8年第1回（1月）臨時会 議案審議結果」PDFと議会だより第188号による。",
       "sourceUrls": [
+        "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kairinjikaisingikekka.pdf",
         "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori188web1.pdf",
-        "https://topics.smt.docomo.ne.jp/amp/article/townnews/region/townnews-821875",
         "https://www.town.aikawa.kanagawa.jp/assembly/kouhou/gikai_dayori/17737.html"
       ]
     },
@@ -51,171 +53,189 @@
           "number": "町長提出第3号",
           "title": "愛川町非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年第1回定例会（3月定例会、2月27日〜3月25日）に提出された条例改正です。議会だより第189号（令和8年5月15日発行）によると、有害鳥獣対策の担い手の確保に向け、隊員の処遇改善及び担い手の確保に必要な措置として、出動の際に支給している費用弁償の額を引き上げ、有害鳥獣対策の一層の充実・強化を図るものです。費用弁償は1回につき改正前の4,200円から8,000円に引き上げられました。施行期日は令和8年4月1日です。\n同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-4",
           "number": "町長提出第4号",
           "title": "愛川町国民健康保険税条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された国民健康保険税条例の改正です。議会だより第189号によると、子ども・子育て支援法の改正に伴い、令和8年度から支援納付金を国民健康保険税に追加し、税率等を定めるとともに、低所得者への軽減措置を整備するため所要の改正を行うものです。施行期日は令和8年4月1日です。\n補正予算・条例・事件議案に対する個人総括質疑では、茅孝之議員、佐藤議員、鈴木議員、井出議員、花上議員の5名が質疑を行い、質疑項目の一つに「愛川町国民健康保険税条例の一部改正について（条例改正の背景について）」が挙げられています。同号は賛成10人・反対3人で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "賛成10・反対3",
           "summary": "子ども・子育て支援金制度創設に伴い国民健康保険税に納付金分を追加し、税率等を見直すもの。低所得者への軽減措置等を含む（議会だより189号）。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-5",
           "number": "町長提出第5号",
           "title": "愛川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された、家庭的保育事業等の設備及び運営に関する基準を定める条例の改正です。議会だより第189号によると、児童福祉法の一部改正に伴い、0歳6か月から満3歳未満の未就園児を対象に、保護者の就労要件を問わず、月一定時間までの利用可能枠の中で、保育所等で時間単位等で柔軟に利用できる新たな通園制度として、乳児等通園支援事業、通称「こども誰でも通園制度」が定められたものです。その事業認可は国が定める基準に基づき市町村が行うこととされたことから、本町が認可を行うための設備・運営基準を規定する所要の改正を行うものです。施行期日は令和8年4月1日です。\n個人総括質疑の項目には「愛川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正（こども誰でも通園制度導入の利点について）」が挙げられています。同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
           "summary": "乳児等通園支援（こども誰でも通園制度）関係の基準改正。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-6",
           "number": "町長提出第6号",
           "title": "愛川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された、特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の改正です。議会だより第189号によると、子ども・子育て支援法の一部改正に伴い「乳児等のための支援給付制度」が創設されることから、これに対応し、乳児等通園支援事業の事業者の基準確認を本町が行うため、本条例に特定乳児等通園支援事業の運営に関する基準を追加する等の所要の改正を行うものです。施行期日は令和8年4月1日です。\n同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-7",
           "number": "町長提出第7号",
           "title": "愛川町介護保険条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された介護保険条例の改正です。議会だより第189号によると、介護保険法施行令の一部改正に伴い、令和7年度税制改正による見直しの影響により保険料段階が変わりうる第1号被保険者について、当該見直し前と同様の判定となるよう、保険料の額の算定の特例を定めるため、所要の改正を行うものです。施行期日は令和8年4月1日です。\n同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
           "summary": "税制改正に伴う第1号被保険者の保険料段階の見直し等。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-8",
           "number": "町長提出第8号",
           "title": "愛川町都市公園の設置及び管理に関する条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された、都市公園の設置及び管理に関する条例の改正です。議会だより第189号によると、中津工業団地第1号公園の水泳プールは、老朽化した施設の改修経費の増大に加え、利用者の減少等により、運営の継続に多くの課題があることから、当該施設を廃止するため、所要の改正を行うものです。施行期日は令和8年4月1日です。\n同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
           "summary": "中津工業団地第1号公園プールの廃止関係（議会だより189号）。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-9",
           "number": "町長提出第9号",
           "title": "愛川町消防団員等公務災害補償条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された、消防団員等公務災害補償条例の改正です。議会だより第189号によると、「非常勤消防団員等に係る損害賠償の基準を定める政令」の一部改正に伴い、補償基礎額が引き上げられ、扶養に係る加算額が変更されたことから、所要の改正を行うものです。施行期日は令和8年4月1日です。\n個人総括質疑の項目には「愛川町消防団員等公務災害補償条例の一部改正（補償基礎額の根拠について）」が挙げられています。同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-10",
           "number": "町長提出第10号",
           "title": "愛川町火災予防条例の一部を改正する条例の制定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された火災予防条例の改正です。議会だより第189号によると、「対象火気器具等の取扱いに関する条例の制定に関する基準を定める省令」の一部改正に伴い、屋外等のテントやバレル（樽型の設備）に放熱設備を設置する簡易サウナ設備に対し、位置及び構造の基準等が定められたことから、所要の改正を行うものです。施行期日は令和8年3月31日です。\n同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
           "summary": "簡易サウナ設備等に関する基準の整備。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-11",
           "number": "町長提出第11号",
           "title": "専決処分の承認について（令和7年度愛川町一般会計補正予算（第7号））",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された専決処分の承認議案で、令和7年度一般会計補正予算（第7号）に関するものです。議会だより第189号によると、令和8年1月19日に内閣総理大臣が解散を表明し、同23日に衆議院が解散、第51回衆議院議員総選挙が同27日公示、2月8日に執行されたことから、この選挙執行経費を専決処分したものです。補正予算の詳細は、歳入歳出予算の総額にそれぞれ1,598万4千円を追加し、一般会計の総額を160億3,102万1千円としたものです。\n同号は賛成全員で承認・可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
           "summary": "衆議院議員総選挙の執行経費（2026年1月27日公示、2月8日執行）。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-12",
           "number": "町長提出第12号",
           "title": "令和7年度愛川町一般会計補正予算（第8号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和7年度一般会計補正予算（第8号）です。議会だより第189号によると、歳入歳出予算の総額にそれぞれ3億7,333万8千円を追加し、一般会計の総額を164億435万9千円としたものです。\n主な内容は、子ども・子育て支援金制度の開始に伴い、掛金や負担金の算出等を円滑に行うための給与システム改修費や、県補助金を活用し、新規就農者1名に対して経営開始資金を補助するとともに、有機農業に取り組もうとする新規就農者2名に対し、初年度の掛かり増し経費の補助等を見込んだものです。同号は賛成全員で可決されたと伝えています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-13",
           "number": "町長提出第13号",
           "title": "令和7年度愛川町国民健康保険特別会計補正予算（第2号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和7年度国民健康保険特別会計補正予算（第2号）です。議会だより第189号は、本件と後期高齢者医療特別会計補正予算（第1号）をまとめて「賛成10人・反対3人」で可決されたと伝えています。同号には補正額や増減の内訳の説明は掲載されていません。\nなお、補正予算・条例・事件議案に対する個人総括質疑の項目の一つに「滞納保険税延滞金減額（減額の詳細について）」が挙げられていますが、その質疑と答弁の内容は同号では確認できませんでした。推測で補わず、確認できた範囲のみを記しています。",
+          "detailStatus": "ready",
           "vote": "賛成10・反対3",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-14",
           "number": "町長提出第14号",
           "title": "令和7年度愛川町後期高齢者医療特別会計補正予算（第1号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和7年度後期高齢者医療特別会計補正予算（第1号）です。議会だより第189号は、本件と国民健康保険特別会計補正予算（第2号）をまとめて「賛成10人・反対3人」で可決されたと伝えています。同号には補正額や増減の内訳の説明は掲載されていません。\n討論では、日本共産党の小林敬子議員が「国保、後期高齢者医療及び下水道の予算を除き、賛成の立場」で討論したと同号が伝えています。推測で補わず、確認できた範囲のみを記しています。",
+          "detailStatus": "ready",
           "vote": "賛成10・反対3",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-15",
           "number": "町長提出第15号",
           "title": "令和7年度愛川町介護保険特別会計補正予算（第3号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和7年度介護保険特別会計補正予算（第3号）です。議会だより第189号は、本件を含む介護保険・公共下水道事業・水道事業の各補正予算をまとめて賛成全員で可決されたと伝えています。同号には補正額や増減の内訳の説明は掲載されていません。推測で補わず、確認できた範囲のみを記しています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-16",
           "number": "町長提出第16号",
           "title": "令和7年度愛川町公共下水道事業会計補正予算（第4号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和7年度公共下水道事業会計補正予算（第4号）です。議会だより第189号は、本件を含む介護保険・公共下水道事業・水道事業の各補正予算をまとめて賛成全員で可決されたと伝えています。同号には補正額や増減の内訳の説明は掲載されていません。推測で補わず、確認できた範囲のみを記しています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-17",
           "number": "町長提出第17号",
           "title": "令和7年度愛川町水道事業会計補正予算（第1号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和7年度水道事業会計補正予算（第1号）です。議会だより第189号は、本件を含む介護保険・公共下水道事業・水道事業の各補正予算をまとめて賛成全員で可決されたと伝えています。同号には補正額や増減の内訳の説明は掲載されていません。推測で補わず、確認できた範囲のみを記しています。",
+          "detailStatus": "ready",
           "vote": "起立全員",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-18",
           "number": "町長提出第18号",
           "title": "令和8年度愛川町一般会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和8年度一般会計当初予算です。議会だより第189号によると、予算額は158億900万円で、構成比55.9パーセント、前年度比2.7パーセント増です。全会計の総額は282億9,422万6千円で、同号は「切れ目のない子育て支援と町民生活重視の予算」と見出しを付けています。\n当初予算は各常任委員会に付託され、現地調査と質疑が行われました。同号が紹介する質疑には、観光・産業連携拠点づくり推進事業費の基本設計業務委託料の詳細、半原204号線歩道の設置、乳幼児等へのRSウイルスワクチン接種事業費、高齢者バスフリーパス乗車券購入費助成事業費、スクールロイヤー相談事業費などがあります。\n討論では、愛川の新時代・熊坂健太郎議員、公明党・佐藤りえ議員、令和あいかわ・阿部隆之議員が全議案に賛成の立場で要望等を交えて討論し、令和あいかわ・小島総一郎議員が反対の立場で討論したと同号が伝えています。反対討論では、観光・産業連携拠点づくり推進事業費の基本設計業務委託について、8年度予算への計上は反対である旨が述べられています。また、一般会計予算に対する附帯決議が議員提出議案として提出され、賛成全員で可決されました。附帯決議は、観光・産業連携拠点整備基本設計業務委託について、基本設計を進める中で議会にその内容を説明するとともに、今後の事業の進め方や整備内容について、適切な時期に議会と十分な協議を行う場を設けることを求めるものです。\n本予算は賛成12人・反対1人で可決されました（議長は表決に含みません）。",
+          "detailStatus": "ready",
           "vote": "賛成12・反対1",
           "summary": "158億900万円、前年度比+2.7%（+4億900万円）で6年連続過去最大。全会計総額282億9,422万6千円（+2.8%）。「切れ目のない子育て支援と町民生活重視の予算」。小学校給食費の完全無償化、中学校給食費の保護者負担軽減、高齢者フリーパス（かなちゃんパス）購入費助成、乳児等通園支援、保育士等給付金の拡大、18歳までの小児医療費助成、校務支援システム導入、消防無線整備・半原分署改修等。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-19",
           "number": "町長提出第19号",
           "title": "令和8年度愛川町国民健康保険特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和8年度国民健康保険特別会計当初予算です。議会だより第189号の各会計予算額表によると、予算額は45億7,100万円で、構成比16.2パーセント、前年度比1.5パーセント増です。\n討論では、日本共産党の小林敬子議員が「国保、後期高齢者医療及び下水道の予算を除き、賛成の立場」で討論したと同号が伝えています。本予算は賛成10人・反対3人で可決されました（議長は表決に含みません）。",
+          "detailStatus": "ready",
           "vote": "賛成10・反対3",
           "summary": "45億7,100万円（前年度比+1.5%）。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-20",
           "number": "町長提出第20号",
           "title": "令和8年度愛川町後期高齢者医療特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "3月定例会に提出された令和8年度後期高齢者医療特別会計当初予算です。議会だより第189号の各会計予算額表によると、予算額は8億5,200万円で、構成比3.0パーセント、前年度比17.0パーセント増です。\n討論では、日本共産党の小林敬子議員が「国保、後期高齢者医療及び下水道の予算を除き、賛成の立場」で討論したと同号が伝えています。本予算は賛成10人・反対3人で可決されました（議長は表決に含みません）。",
+          "detailStatus": "ready",
           "vote": "賛成10・反対3",
-          "summary": "8億5,200万9千円（前年度比+17.0%、議会だより189号表記）。",
-          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kaiteireikaisingikekka.pdf"
+          "summary": "8億5,200万円（前年度比+17.0%、議会だより189号表記）。",
+          "sourceUrl": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidayori189.pdf"
         },
         {
           "id": "2026-03-regular1-21",
@@ -1655,10 +1675,6 @@
       "url": "https://www.town.aikawa.kanagawa.jp/soshiki/gikai/schedule/shitsumon/17741.html"
     },
     {
-      "label": "タウンニュース「愛川町議会 補正予算を可決 物価高対策を柱に」",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/townnews/region/townnews-821875"
-    },
-    {
       "label": "令和8年第1回定例会一般質問項目PDF",
       "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R0803ippanshitsumonyoushi.pdf"
     },
@@ -1733,6 +1749,10 @@
     {
       "label": "令和8年第2回愛川町議会定例会提出予定議案一覧表（PDF）",
       "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/34/gian2026-02.pdf"
+    },
+    {
+      "label": "令和8年第1回（1月）臨時会 議案審議結果（PDF）",
+      "url": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai1kairinjikaisingikekka.pdf"
     }
   ]
 }
